@@ -1,0 +1,40 @@
+berceau : 49,5 mm × 57,6 mm × 24,8 mm, PETG (impression 3D, à plat), 18,1 g
+
+EFFORTS MAXIMAUX
+  Appui sur le dessus : casse vers 279 N, à 16 mm de hauteur, côté haut en X, côté haut en Y (x 49,5 mm, y 52,3 mm) : la matière cède ; bouge de 68,6 µm sous 60 N
+  Arrachement vers le haut : casse vers 110 N, à 16 mm de hauteur, côté haut en X, côté haut en Y (x 49,5 mm, y 52,3 mm) : les couches se décollent ; bouge de 68,6 µm sous 60 N
+  Poussée en haut, dans la longueur : casse vers 334 N, à 24,3 mm de hauteur, côté haut en X, côté haut en Y (x 45,9 mm, y 54,7 mm) : la matière cède ; bouge de 81,2 µm sous 60 N
+  Poussée en haut, dans la largeur : casse vers 270 N, à 16 mm de hauteur, côté haut en X, au milieu en Y (x 49,5 mm, y 28,7 mm) : les couches se décollent ; bouge de 93,8 µm sous 60 N
+  Torsion : casse vers 0,94 N·m, à 24,3 mm de hauteur, côté haut en X, côté haut en Y (x 49 mm, y 46,7 mm) : les couches se décollent ; bouge de 0,138 mm sous 0,86 N·m
+  Chute sur le dessus : casse au-delà de 251 mm environ (choc à plat ; sur un coin, compte trois fois moins)
+
+DIAGNOSTIC
+  [À surveiller] Peu de marge à 0,86 N·m en « torsion » : rupture vers 0,94 N·m, à 24,3 mm de hauteur, côté haut en X, côté haut en Y (x 49 mm, y 46,7 mm).
+      Amélioration : Épaissis cet endroit, ajoute un congé d’au moins 1,24 mm dans l’angle ou une nervure. Ou imprime la pièce couchée : ici l’effort tire sur les couches (empilées selon Z).
+  [À surveiller] Paroi très fine : 0,779 mm. Une buse de 0,4 mm a besoin de 0,8 mm.
+      Amélioration : Porte les parois à 1,2 mm au moins.
+  [Point fort] Stable posée : il faut la pencher de 66 ° pour qu’elle tombe.
+  [Point fort] Elle supporte le soleil et une voiture fermée en été.
+
+ÉQUILIBRE ET BASCULE
+  Centre de gravité : x 24,8 mm, y 28,7 mm, à 11 mm de hauteur
+  Point de bascule : penche de 66,0 ° vers +X et elle tombe
+  Poussée qui la renverse, en haut : 0,18 N
+
+CHALEUR ET SOLEIL
+  Ramollit vers : 68 °C
+  À l’ombre, 25 °C : 25 °C : garde 98 % de sa résistance, casse vers 0,92 N·m
+  Plein soleil d’été, pièce claire : 43 °C : garde 78 % de sa résistance, casse vers 0,73 N·m
+  Voiture fermée au soleil, pièce claire : 66 °C : garde 52 % de sa résistance, casse vers 0,49 N·m
+  Dilatation au soleil : 69,7 µm sur la plus grande longueur
+  Si elle est bloquée entre deux appuis : contrainte de 2,42 MPa
+
+IMPRESSION 3D
+  Matière : 18,1 g, soit environ 0,36 € à 20 €/kg
+  Durée estimée : 0,4 h (débit moyen de 10 mm³/s)
+  Surplombs de plus de 45° : 6 % de la surface
+  Contact avec le plateau : 22,1 cm²
+  Paroi la plus fine : 0,779 mm
+  Taille : tient sur un plateau de 256 mm
+
+Résultats rangés dans essais-aerolab/pieces/berceau

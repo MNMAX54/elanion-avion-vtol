@@ -1,0 +1,37 @@
+Vitesse                 25 m/s, air, niveau de la mer
+Traînée                 18 ± < 1 N
+Portance                102 ± < 1 N
+Force latérale          0 ± < 1 N
+Finesse                 5,57
+Cx, Cz, Cy              0,1098  0,6114  0,0000
+Surface de référence    0,4348 m² (vue de dessus)
+Moment de tangage       −0,548 N·m
+Reynolds, Mach          1,19 millions  0,073
+Contrainte maximale     620 kPa
+Coefficient de sécurité 16,1
+Flèche maximale         2,61 mm
+Masse                   2,94 kg
+Vitesse limite          100 m/s
+Attention : Parois fines : 48 % des éléments traversent une épaisseur de moins de 1,5 élément (20,67 mm). Les contraintes y sont approchées ; augmente la résolution pour les affiner.
+Attention : La peau (0,45 mm) est très mince devant un élément (13,78 mm) : augmente la résolution pour des contraintes fiables.
+
+EFFORTS MAXIMAUX
+  Vitesse maximale étudiée : 37,5 m/s (135 km/h)
+  Traînée à cette vitesse : 41,1 N
+  Contrainte maximale dans ce cas : 1,40 MPa, à 376 mm du nez, à 364 mm à droite de l’axe
+  Flèche maximale dans ce cas : 5,87 mm
+  Coefficient de sécurité dans ce cas : 3,2 (résistance entre couches : 45 % du matériau)
+
+D’OÙ VIENT LA TRAÎNÉE
+  Avant (premier quart) : 1,82 N (10 %)
+  Milieu : 10,8 N (59 %)
+  Arrière (dernier quart) : 5,68 N (31 %)
+  Partie centrale (20 % de l’envergure) : 6,40 N (35 %)
+  Ailes : 11,9 N (65 %)
+
+DIAGNOSTIC
+  [À surveiller] Des parois sont plus fines que les éléments du calcul : contraintes et flèche sont approchées.
+      Amélioration : Refais le calcul de structure avec --finesse fin, ou isole la pièce qui t’inquiète.
+  [À surveiller] L’air décolle sur 11 % de la surface, en moyenne à 297 mm du nez, sur l’axe.
+      Amélioration : Adoucis la forme juste en amont de cette zone : arrière plus long et effilé, arête arrondie, raccord progressif (12° de pente au plus vers l’arrière).
+  [Point fort] La structure encaisse le cas le plus dur, avec un coefficient de sécurité de 3,2.

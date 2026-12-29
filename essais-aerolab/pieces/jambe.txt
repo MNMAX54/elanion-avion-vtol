@@ -1,0 +1,38 @@
+jambes : 13,7 mm × 127 mm × 20 mm, PETG (impression 3D, à plat), 11,9 g
+
+EFFORTS MAXIMAUX
+  Appui sur le dessus : casse vers 868 N, à 13,1 mm de hauteur, côté bas en X, côté haut en Y (x 2,48 mm, y 111 mm) : les couches se décollent ; bouge de 33,4 µm sous 60 N
+  Arrachement vers le haut : casse vers 384 N, à 15,1 mm de hauteur, côté bas en X, côté haut en Y (x 2,75 mm, y 112 mm) : les couches se décollent ; bouge de 33,4 µm sous 60 N
+  Poussée en haut, dans la longueur : casse vers 136 N, à 14,3 mm de hauteur, côté haut en X, côté haut en Y (x 9,78 mm, y 113 mm) : les couches se décollent ; bouge de 0,269 mm sous 60 N
+  Poussée en haut, dans la largeur : casse vers 229 N, à 15,1 mm de hauteur, côté haut en X, côté haut en Y (x 9,22 mm, y 112 mm) : les couches se décollent ; bouge de 89,4 µm sous 60 N
+  Torsion : casse vers 1,0 N·m, à 18,3 mm de hauteur, côté bas en X, côté haut en Y (x 2,03 mm, y 115 mm) : les couches se décollent ; bouge de 0,536 mm sous 1,9 N·m
+  Chute sur le dessus : casse au-delà de 1,80 m environ (choc à plat ; sur un coin, compte trois fois moins)
+
+DIAGNOSTIC
+  [Défaut] Elle casse avant 1,9 N·m en « torsion », à 18,3 mm de hauteur, côté bas en X, côté haut en Y (x 2,03 mm, y 115 mm).
+      Amélioration : Épaissis cet endroit, ajoute un congé d’au moins 1 mm dans l’angle ou une nervure. Ou imprime la pièce couchée : ici l’effort tire sur les couches (empilées selon Z).
+  [Point fort] Stable posée : il faut la pencher de 24 ° pour qu’elle tombe.
+  [Point fort] Elle supporte le soleil et une voiture fermée en été.
+
+ÉQUILIBRE ET BASCULE
+  Centre de gravité : x 5,86 mm, y 63,3 mm, à 7,7 mm de hauteur
+  Point de bascule : penche de 24,3 ° vers -X et elle tombe
+  Poussée qui la renverse, en haut : 0,020 N
+
+CHALEUR ET SOLEIL
+  Ramollit vers : 68 °C
+  À l’ombre, 25 °C : 25 °C : garde 98 % de sa résistance, casse vers 0,99 N·m
+  Plein soleil d’été, pièce claire : 43 °C : garde 78 % de sa résistance, casse vers 0,79 N·m
+  Voiture fermée au soleil, pièce claire : 66 °C : garde 52 % de sa résistance, casse vers 0,53 N·m
+  Dilatation au soleil : 0,153 mm sur la plus grande longueur
+  Si elle est bloquée entre deux appuis : contrainte de 2,42 MPa
+
+IMPRESSION 3D
+  Matière : 11,9 g, soit environ 0,24 € à 20 €/kg
+  Durée estimée : 0,3 h (débit moyen de 10 mm³/s)
+  Surplombs de plus de 45° : 1 % de la surface
+  Contact avec le plateau : 8,3 cm²
+  Paroi la plus fine : 2,09 mm
+  Taille : tient sur un plateau de 256 mm
+
+Résultats rangés dans essais-aerolab/pieces/jambe

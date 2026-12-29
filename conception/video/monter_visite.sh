@@ -1,0 +1,3 @@
+# Assemble images + calque + son : bash monter_visite.sh dossier_video sortie.mp4 qualité
+set -e; cd "$1"; TAG="-colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv"
+ffmpeg -v error -y -framerate 24 -i plans/%04d.jpg -framerate 24 -i calq/%04d.png -i visite.wav -filter_complex "[0]scale=1920:1080:flags=lanczos:in_color_matrix=bt601:in_range=pc:out_color_matrix=bt709:out_range=tv,unsharp=5:5:0.4:5:5:0,setsar=1,format=yuv420p[a];[1]scale=out_color_matrix=bt709:out_range=tv,format=yuva420p[b];[a][b]overlay,fade=t=in:st=0:d=0.5,fade=t=out:st=139.5:d=1,format=yuv420p[v]" -map "[v]" -map 2:a -frames:v 3372 $TAG -c:v libx264 -crf $3 -preset medium -profile:v high -c:a aac -b:a 224k -movflags +faststart "$2"

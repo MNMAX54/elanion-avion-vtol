@@ -1,0 +1,7 @@
+[package]
+name = "elanion-noyau"
+version = "1.0.0"
+edition = "2021"
+description = "Coeur du contrôleur de vol ÉLANION : estimation, régulation, mélangeur, sécurités (no_std)"
+[dependencies]
+libm = "0.2"

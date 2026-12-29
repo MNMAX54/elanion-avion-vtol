@@ -1,0 +1,38 @@
+fuselage_avant : 125 mm × 125 mm × 245 mm, LW-ASA (ASA expansé, valeurs indicatives), 81,4 g
+
+EFFORTS MAXIMAUX
+  Appui sur le dessus : casse vers 425 N, à 241 mm de hauteur, au milieu en X, au milieu en Y (x 58,8 mm, y 72,9 mm) : les couches se décollent ; bouge de 47,0 µm sous 20 N
+  Arrachement vers le haut : casse vers 216 N, à 178 mm de hauteur, côté haut en X, au milieu en Y (x 104 mm, y 60,2 mm) : les couches se décollent ; bouge de 47,0 µm sous 20 N
+  Poussée en haut, dans la longueur : casse vers 38 N, à 178 mm de hauteur, côté haut en X, au milieu en Y (x 104 mm, y 60,2 mm) : les couches se décollent ; bouge de 0,74 mm sous 20 N
+  Poussée en haut, dans la largeur : casse vers 55 N, à 178 mm de hauteur, au milieu en X, côté haut en Y (x 60,2 mm, y 104 mm) : les couches se décollent ; bouge de 0,692 mm sous 20 N
+  Torsion : casse vers 3,1 N·m, à 8,94 mm de hauteur, au milieu en X, côté haut en Y (x 73 mm, y 118 mm) : les couches se décollent ; bouge de 0,26 mm sous 0,63 N·m
+  Chute sur le dessus : casse au-delà de 265 mm environ (choc à plat ; sur un coin, compte trois fois moins)
+
+DIAGNOSTIC
+  [À surveiller] Peu de marge à 20 N en « poussée en haut, dans la longueur » : rupture vers 38 N, à 178 mm de hauteur, côté haut en X, au milieu en Y (x 104 mm, y 60,2 mm).
+      Amélioration : Épaissis cet endroit, ajoute un congé d’au moins 6,27 mm dans l’angle ou une nervure. Ou imprime la pièce couchée : ici l’effort tire sur les couches (empilées selon Z).
+  [Point fort] Stable posée : il faut la pencher de 15 ° pour qu’elle tombe.
+  [Point fort] Elle supporte le soleil et une voiture fermée en été.
+
+ÉQUILIBRE ET BASCULE
+  Centre de gravité : x 59 mm, y 59,2 mm, à 117 mm de hauteur
+  Point de bascule : penche de 14,7 ° vers -Y et elle tombe
+  Poussée qui la renverse, en haut : 0,10 N
+
+CHALEUR ET SOLEIL
+  Ramollit vers : 90 °C
+  À l’ombre, 25 °C : 25 °C : garde 99 % de sa résistance, casse vers 37 N
+  Plein soleil d’été, pièce claire : 43 °C : garde 85 % de sa résistance, casse vers 32 N
+  Voiture fermée au soleil, pièce claire : 66 °C : garde 68 % de sa résistance, casse vers 26 N
+  Dilatation au soleil : 0,469 mm sur la plus grande longueur
+  Si elle est bloquée entre deux appuis : contrainte de 1,25 MPa
+
+IMPRESSION 3D
+  Matière : 81,4 g, soit environ 1,63 € à 20 €/kg
+  Durée estimée : 3,8 h (débit moyen de 10 mm³/s)
+  Surplombs de plus de 45° : 1 % de la surface
+  Contact avec le plateau : 19,2 cm²
+  Paroi la plus fine : 1,39 mm
+  Taille : tient sur un plateau de 256 mm
+
+Résultats rangés dans essais-aerolab/pieces/coque

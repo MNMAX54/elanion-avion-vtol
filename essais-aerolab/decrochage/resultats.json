@@ -1,0 +1,245 @@
+{
+  "aerodynamique": {
+    "avertissements": [],
+    "centre_de_poussee_depuis_nez_m": 0.36527476431531053,
+    "cl": -0.00007131471961391086,
+    "cm": -0.01196990301061892,
+    "cn": -0.000023828399687692586,
+    "cx": 0.08093316517005626,
+    "cy": -0.0001449311578285778,
+    "cz": 0.6049476349369938,
+    "finesse": 7.474656819190027,
+    "frottement_n": [
+      0.3781480364307051,
+      0.00002330923554450853,
+      -0.04734884925260612
+    ],
+    "incertitude_cx": 6.358947580207069e-6,
+    "incertitude_cy": 4.1175631713303516e-7,
+    "incertitude_cz": 0.00038054427811925784,
+    "incertitude_n": [
+      0.00024383476469147405,
+      0.000015788855534973952,
+      0.014592025384627332
+    ],
+    "laterale_n": -0.005557406209101568,
+    "longueur_reference_m": 0.6962258815765381,
+    "mach": 0.035263626223922616,
+    "moment_n_m": [
+      -0.0019038806635173345,
+      -0.3195590897569756,
+      -0.0006361439777589913
+    ],
+    "portance_n": 23.1968045584553,
+    "pression_dynamique_pa": 88.20000130494873,
+    "reynolds": 571985.3679835865,
+    "stable": true,
+    "surface_reference": "vue de dessus",
+    "surface_reference_m2": 0.4347522003173828,
+    "trainee_n": 3.1033939242402524
+  },
+  "air": {
+    "cellules": 3052480,
+    "densite_kg_m3": 1.225000018124288,
+    "duree_s": 123.609835583,
+    "fluide": "Air au niveau de la mer",
+    "plus_petite_cellule_m": 0.006082008454009949,
+    "qualite": "Normal",
+    "sol": "vol libre",
+    "vitesse_m_s": 12.0
+  },
+  "diagnostic": {
+    "constats": [
+      {
+        "amelioration": "Refais le calcul de structure avec --finesse fin, ou isole la pièce qui t'inquiète.",
+        "constat": "Des parois sont plus fines que les éléments du calcul : contraintes et flèche sont approchées.",
+        "niveau": "À surveiller"
+      },
+      {
+        "amelioration": "Adoucis la forme juste en amont de cette zone : arrière plus long et effilé, arête arrondie, raccord progressif (12° de pente au plus vers l'arrière).",
+        "constat": "L'air décolle sur 9 % de la surface, en moyenne à 291 mm du nez, sur l'axe.",
+        "niveau": "À surveiller"
+      },
+      {
+        "amelioration": "Vole plus vite, allège, ou agrandis l'aile : 117 % de surface en plus ramènerait l'incidence vers 5°.",
+        "constat": "Il porte ses 2,29 kg à 12,0 m/s (43 km/h) avec 10,9 ° d'incidence.",
+        "niveau": "À surveiller"
+      },
+      {
+        "amelioration": "Elle se fait surtout sur le milieu de la longueur (59 %) : bouche les joints, ponce la surface, arrondis les raccords et affine le bord de fuite. Le calcul la surestime un peu : compare des versions entre elles plutôt que la valeur brute.",
+        "constat": "Traînée élevée pour une aile : Cx minimal de 0,064, finesse maximale de 7,8 à 12,0 °.",
+        "niveau": "À surveiller"
+      },
+      {
+        "amelioration": null,
+        "constat": "La structure encaisse le cas le plus dur, avec un coefficient de sécurité de 4,9.",
+        "niveau": "Point fort"
+      },
+      {
+        "amelioration": null,
+        "constat": "Stable en tangage, avec une marge de 10,0 % de la corde.",
+        "niveau": "Point fort"
+      }
+    ],
+    "efforts_maximaux": {
+      "Coefficient de sécurité dans ce cas": "4,9 (résistance entre couches : 45 % du matériau)",
+      "Contrainte maximale dans ce cas": "913 kPa, à 376 mm du nez, à 364 mm à droite de l'axe",
+      "Facteur de charge à ne pas dépasser (marge 1,5)": "22,9",
+      "Flèche maximale dans ce cas": "3,91 mm",
+      "Portance maximale (nez cabré à fond à cette vitesse)": "157 N",
+      "Soit un facteur de charge de": "7,0 fois le poids",
+      "Traînée à cette vitesse": "10,6 N",
+      "Vitesse maximale étudiée": "25,0 m/s (90 km/h)",
+      "Vitesse minimale de vol": "9,5 m/s (34 km/h) à la plus forte incidence essayée"
+    },
+    "origine_trainee": {
+      "Ailes": "1,89 N (61 %)",
+      "Arrière (dernier quart)": "1,06 N (34 %)",
+      "Avant (premier quart)": "0,208 N (7 %)",
+      "Milieu": "1,84 N (59 %)",
+      "Partie centrale (20 % de l'envergure)": "1,21 N (39 %)"
+    }
+  },
+  "objet": {
+    "avertissements": [
+      "Le maillage a des trous (2608 arêtes ouvertes) : l'intérieur est estimé, le volume et la masse sont approchés",
+      "6781 arête(s) partagée(s) par plus de deux triangles : des pièces se touchent ou se recouvrent",
+      "5460 triangle(s) à l'envers, retourné(s) vers l'extérieur"
+    ],
+    "derapage_deg": 0.0,
+    "dimensions_m": [
+      0.7000000000000001,
+      1.24,
+      0.2073309326171875
+    ],
+    "incidence_deg": 11.0,
+    "nom": "elanion-v2",
+    "roulis_deg": 0.0,
+    "surface_dessus_m2": 0.4347522003173828,
+    "surface_face_m2": 0.0966190948486328,
+    "triangles": 412454
+  },
+  "polaire": [
+    {
+      "cm": -0.0060880318058871155,
+      "cx": 0.06366330367203735,
+      "cz": 0.43455796813106473,
+      "finesse": 6.825878379948643,
+      "incidence_deg": 8.0
+    },
+    {
+      "cm": -0.006975264040067417,
+      "cx": 0.07390364695953322,
+      "cz": 0.5254438877484043,
+      "finesse": 7.1098505874292925,
+      "incidence_deg": 10.0
+    },
+    {
+      "cm": -0.013988113959662537,
+      "cx": 0.08557497469690407,
+      "cz": 0.6689534314256583,
+      "finesse": 7.817161895694486,
+      "incidence_deg": 12.0
+    },
+    {
+      "cm": -0.015056486609796856,
+      "cx": 0.10525476504305724,
+      "cz": 0.7560610183192746,
+      "finesse": 7.183152401793762,
+      "incidence_deg": 14.0
+    },
+    {
+      "cm": -0.014392268249678541,
+      "cx": 0.1266195210836697,
+      "cz": 0.8444694831867606,
+      "finesse": 6.669346684929715,
+      "incidence_deg": 16.0
+    },
+    {
+      "cm": -0.025954415433796604,
+      "cx": 0.1804919776140667,
+      "cz": 0.8946917072427719,
+      "finesse": 4.956961074224741,
+      "incidence_deg": 18.0
+    },
+    {
+      "cm": -0.03435838802549047,
+      "cx": 0.229681856774979,
+      "cz": 0.9427275770530015,
+      "finesse": 4.1044930160791875,
+      "incidence_deg": 20.0
+    }
+  ],
+  "structure": {
+    "avertissements": [
+      "Parois fines : 48 % des éléments traversent une épaisseur de moins de 1,5 élément (20.67 mm). Les contraintes y sont approchées ; augmente la résolution pour les affiner.",
+      "La peau (0.45 mm) est très mince devant un élément (13.78 mm) : augmente la résolution pour des contraintes fiables."
+    ],
+    "cas": [
+      {
+        "acceleration_m_s2": [
+          1.060109385336587,
+          -0.0018983861617786547,
+          7.92395440551222
+        ],
+        "force_appliquee_n": [
+          3.103393739085388,
+          -0.005557388520770121,
+          23.196804811851525
+        ],
+        "iterations": 72,
+        "nom": "Air",
+        "reaction_n": [
+          -3.1033937390853903,
+          0.005557388520770096,
+          -23.19680481185166
+        ],
+        "residu_relatif": 7.914826508627816e-9
+      },
+      {
+        "acceleration_m_s2": [
+          0.0,
+          0.0,
+          -9.806650000000056
+        ],
+        "force_appliquee_n": [
+          0.0,
+          0.0,
+          -28.708260328946217
+        ],
+        "iterations": 0,
+        "nom": "Pesanteur",
+        "reaction_n": [
+          7.108825295558246e-29,
+          3.602168789089189e-29,
+          28.70826032894639
+        ],
+        "residu_relatif": 0.0
+      }
+    ],
+    "centre_de_gravite_m": [
+      0.03817176419560255,
+      0.0003663779529587828,
+      0.36990303310120176
+    ],
+    "coefficient_securite": 74.0711669921875,
+    "contrainte_max_brute_pa": 135005.296875,
+    "contrainte_max_pa": 135005.296875,
+    "duree_s": 0.63035025,
+    "elements": 8562,
+    "fixation": "vol libre",
+    "fleche_max_m": 0.0005783673259429634,
+    "masse_kg": 2.927427850381736,
+    "materiau": {
+      "densite_kg_m3": 600.0,
+      "limite_elasticite_pa": 10000000.0,
+      "nom": "LW-ASA (ASA expansé, valeurs indicatives)",
+      "poisson": 0.35,
+      "rupture_pa": 12000000.0,
+      "young_pa": 650000000.0
+    },
+    "remplissage": "peau de 0,45 mm, cœur rempli à 3 %",
+    "taille_element_m": 0.01377777788374159,
+    "vitesse_limite_m_s": 103.21875
+  }
+}

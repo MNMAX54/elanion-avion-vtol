@@ -1,0 +1,59 @@
+{
+  "Chaleur et soleil": {
+    "Dilatation au soleil": "0,25 mm sur la plus grande longueur",
+    "Plein soleil d'été, pièce claire": "43 °C : garde 85 % de sa résistance, casse vers 0,17 N·m",
+    "Ramollit vers": "90 °C",
+    "Si elle est bloquée entre deux appuis": "contrainte de 1,25 MPa",
+    "Voiture fermée au soleil, pièce claire": "66 °C : garde 68 % de sa résistance, casse vers 0,13 N·m",
+    "À l'ombre, 25 °C": "25 °C : garde 99 % de sa résistance, casse vers 0,19 N·m"
+  },
+  "Impression 3D": {
+    "Contact avec le plateau": "0,0 cm²",
+    "Durée estimée": "0,1 h (débit moyen de 10 mm³/s)",
+    "Matière": "1,90 g, soit environ 0,04 € à 20 €/kg",
+    "Paroi la plus fine": "0,815 mm",
+    "Surplombs de plus de 45°": "8 % de la surface",
+    "Taille": "tient sur un plateau de 256 mm"
+  },
+  "constats": [
+    {
+      "amelioration": "Élargis la base de 22,4 mm vers +X, ou alourdis le bas.",
+      "constat": "Posée comme ça, elle tombe toute seule vers +X.",
+      "niveau": "Défaut"
+    },
+    {
+      "amelioration": "Tourne la pièce, ou remplace ces dessous plats par des pentes à 45°.",
+      "constat": "8 % de la surface est en surplomb : il faudra des supports.",
+      "niveau": "À surveiller"
+    },
+    {
+      "amelioration": "Ajoute une bordure (brim) ou une face plate dessous.",
+      "constat": "Elle touche à peine le plateau : elle risque de se décoller.",
+      "niveau": "À surveiller"
+    },
+    {
+      "amelioration": null,
+      "constat": "Elle tient 0,033 N·m dans tous les sens, avec une marge de 6,0 au moins (point faible : torsion, à 2,26 mm de hauteur, côté bas en X, côté haut en Y (x 6,56 mm, y 14,4 mm)).",
+      "niveau": "Point fort"
+    },
+    {
+      "amelioration": null,
+      "constat": "Elle supporte le soleil et une voiture fermée en été.",
+      "niveau": "Point fort"
+    }
+  ],
+  "efforts_maximaux": {
+    "Appui sur le dessus": "casse vers 34 N, à 2,71 mm de hauteur, côté haut en X, au milieu en Y (x 113 mm, y 9,31 mm) : les couches se décollent ; bouge de 85,4 µm sous 1,0 N",
+    "Arrachement vers le haut": "casse vers 29 N, à 2,33 mm de hauteur, côté haut en X, au milieu en Y (x 125 mm, y 6,06 mm) : les couches se décollent ; bouge de 85,4 µm sous 1,0 N",
+    "Chute sur le dessus": "casse au-delà de 2,66 m environ (choc à plat ; sur un coin, compte trois fois moins)",
+    "Poussée en haut, dans la largeur": "casse vers 6,4 N, à 9,13 mm de hauteur, au milieu en X, côté haut en Y (x 43,3 mm, y 15 mm) : les couches se décollent ; bouge de 0,346 mm sous 1,0 N",
+    "Poussée en haut, dans la longueur": "casse vers 41 N, à 2,74 mm de hauteur, côté haut en X, au milieu en Y (x 124 mm, y 7,09 mm) : les couches se décollent ; bouge de 71,2 µm sous 1,0 N",
+    "Torsion": "casse vers 0,20 N·m, à 2,26 mm de hauteur, côté bas en X, côté haut en Y (x 6,56 mm, y 14,4 mm) : les couches se décollent ; bouge de 0,447 mm sous 0,033 N·m"
+  },
+  "origine_trainee": {},
+  "Équilibre et bascule": {
+    "Centre de gravité": "x 64,5 mm, y 11,3 mm, à 9,66 mm de hauteur",
+    "Point de bascule": "penche de −64,8 ° vers +X et elle tombe",
+    "Poussée qui la renverse, en haut": "0,0 N"
+  }
+}

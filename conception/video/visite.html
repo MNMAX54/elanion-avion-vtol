@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Calque de la visite</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=block">
+<style>*{box-sizing:border-box;margin:0}html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;font-family:Archivo,Arial,sans-serif;color:#fff}
+#voile{position:absolute;inset:0;background:linear-gradient(90deg,#070c13f0 0,#070c13d0 28%,#070c1300 56%);opacity:0}
+.e{position:absolute;left:110px;top:300px;width:800px;display:none}.e h2{font-size:86px;font-stretch:118%;font-weight:700;line-height:1.04;letter-spacing:-.015em;overflow:hidden;padding-bottom:12px}.e h2 span{display:block}
+.e .r{font-size:31px;font-weight:560;color:#ff9a66;margin:14px 0 34px}.e p{font-size:43px;line-height:1.34;font-weight:460;color:#eef2f5;max-width:660px}
+#plan{position:absolute;left:104px;bottom:74px;width:240px;height:150px;opacity:0;overflow:visible}
+svg.g{position:absolute;inset:0}#titre,#marque{position:absolute;left:0;right:0;text-align:center;opacity:0}#titre{bottom:96px}#titre b,#marque b{display:block;font-size:104px;font-stretch:120%;font-weight:720;letter-spacing:-.015em}#titre span,#marque span{font-size:42px;font-weight:500;color:#dfe6eb}
+#marque{bottom:84px}#marque b{font-size:140px}#chaine{position:absolute;left:110px;top:190px;width:640px}#chaine div{opacity:0;margin-bottom:52px}#chaine b{display:block;font-size:46px;font-stretch:114%;font-weight:690}#chaine span{font-size:32px;color:#e2e8ec;line-height:1.3;display:block;margin-top:6px}
+</style></head><body><div id="voile"></div><div id="etapes"></div><svg id="plan" viewBox="0 0 240 150"></svg><svg class="g" id="traits" viewBox="0 0 1920 1080"></svg><div id="chaine"></div><div id="titre"><b>Tout ce qu’il y a dedans</b><span>Les composants de l’ÉLANION, un par un</span></div><div id="marque"><b>ÉLANION</b><span>La coque : 40 fichiers imprimés, 1,1 kg de plastique</span></div>
+<script src="visite_points.js"></script><script>
+const $=i=>document.getElementById(i),br=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),l=x=>(x=br(x),x*x*(3-2*x)),s=x=>1-Math.pow(1-br(x),3);
+// durée, titre, référence, explication, position [x, y] en mm sur l'avion
+const E=[
+[144,'La sonde de vitesse','Tube de Pitot et MS4525DO · 33,39 €','L’air entre par la pointe du tube. Sa pression donne la vitesse de l’avion.',[[-60,0]]],
+[144,'Le chef des 4 moteurs','ESC 4-en-1, 45 A · 28,59 €','Il envoie à chaque moteur de décollage le courant que le cerveau demande.',[[20,0]]],
+[144,'Les 2 batteries','Li-ion 4S 4000 mAh · 81,98 € les deux','Elles alimentent tout. Placées à l’avant, elles équilibrent le moteur arrière.',[[107,0],[181,0]]],
+[144,'Les 4 moteurs de décollage','2207, 2450 KV · 65,39 € les quatre','Le courant passe dans les bobines de cuivre. Elles attirent les aimants de la cloche, et elle tourne.',[[196,125],[196,-125],[356,125],[356,-125]]],
+[120,'Les 4 hélices','5 pouces, 3 pales · 8,38 € avec les rechanges','Elles soufflent l’air vers le bas et portent tout l’avion.',[[196,125],[196,-125],[356,125],[356,-125]]],
+[168,'Les volets','48 lamelles imprimées','Ouverts, ils laissent passer l’air pour décoller. Fermés, l’aile redevient lisse pour voler vite.',[[196,125],[196,-125],[356,125],[356,-125]]],
+[144,'Les 9 servos','MG90S · 24,45 € les dix','De petits moteurs qui tournent à l’angle demandé. Ils bougent les volets, les élevons et les pieds.',[[229,49],[229,-49],[389,49],[389,-49],[431,400],[431,-400],[143,22],[474,183],[474,-183]]],
+[144,'L’œil sous le ventre','Capteur MTF-01P · 32,99 €','Une caméra voit le sol défiler, un laser mesure la hauteur. L’avion peut rester sur place.',[[223,0]]],
+[168,'Le cerveau','Raspberry Pi Pico 2 · 8,99 €','Il lit tous les capteurs et corrige les moteurs 1000 fois par seconde. Son programme est écrit en Rust.',[[277,8]]],
+[132,'Le gyroscope','ICM-42688-P · 9,19 €','Il sent la moindre inclinaison. Sans lui, l’avion se retournerait aussitôt.',[[262,-13]]],
+[132,'Le baromètre','BMP280 · 5,69 € les cinq','La pression de l’air baisse quand on monte. Il en déduit la hauteur.',[[290,-14]]],
+[120,'Le régulateur 5 volts','UBEC 3 A · 10,89 €','Il transforme les 15 volts des batteries en 5 volts pour l’électronique.',[[330,-22]]],
+[132,'Le récepteur radio','ELRS 2,4 GHz · 12,99 €','Il reçoit les ordres de ta radiocommande et te renvoie les alertes.',[[330,20]]],
+[144,'Le GPS et la boussole','M10 et QMC5883 · 9,49 €','Ils retiennent le point de départ. Si la radio coupe, l’avion revient tout seul.',[[289,0]]],
+[120,'Le chef du moteur arrière','ESC simple, 45 A · 10,99 €','Même rôle que le premier, mais pour un seul moteur.',[[366,6]]],
+[132,'Le moteur arrière','2216, 1400 KV · 19,99 €','Arrêté en mode drone, il pousse l’avion en mode avion.',[[588,0]]],
+[120,'L’hélice arrière','8 pouces, 3 pales · 2,50 €','Plus grande, elle pousse avec peu d’énergie. C’est elle qui permet d’aller loin.',[[606,0]]],
+[144,'Les 2 élevons','Imprimés, au bord des ailes','Ensemble, ils font monter ou descendre. En sens opposé, ils font pencher et tourner.',[[555,476],[555,-476]]],
+[168,'Les 3 pieds','Imprimés, avec un servo chacun','Ils rentrent en vol pour moins freiner, et ressortent avant de se poser.',[[112,0],[494,260],[494,-260]]],
+[132,'Les longerons','Tubes en carbone, 10 et 6 mm · 17,78 €','Ce sont les os de l’avion. Ils empêchent les ailes de plier.',[]]],INTRO=192,ENS=216,FIN=168,D=[INTRO];E.forEach(e=>D.push(D.at(-1)+e[0]));const fin=D.at(-1);
+E.forEach(e=>{const d=document.createElement('div');d.className='e';d.innerHTML=`<h2><span>${e[1]}</span></h2><div class="r">${e[2]}</div><p>${e[3]}</p>`;$('etapes').append(d);e.d=d});
+const px=(x,y)=>[(y+620)/1240*240,(x+90)/1240*240+6];$('plan').innerHTML=`<path d="${SILHOUETTE.map(c=>'M'+c.map(p=>px(p[0],p[1]).map(v=>v.toFixed(1)).join()).join('L')+'Z').join('')}" fill="#ffffff1c" stroke="#a9bfd2" stroke-width="2"/><g id="pts"></g>`;
+const C=[['Les capteurs sentent','Vitesse, inclinaison, hauteur, position','#7cc4ff',['pitot','optique','gps']],['Le cerveau décide','1000 calculs par seconde','#ffd166',['support']],['Les ESC dosent le courant','Un pour les 4 moteurs, un pour l’arrière','#ff9a66',['esc4','esc1']],['Les moteurs agissent','L’avion vole','#8ee3a1',['moteur_AVD','moteur_AVG','moteur_ARD','moteur_ARG','moteur_P']]];$('chaine').innerHTML=C.map(c=>`<div><b style="color:${c[2]}">${c[0]}</b><span>${c[1]}</span></div>`).join('');
+function dessine(f){
+ $('voile').style.opacity=Math.min(l((f-D[0]+6)/24),l((fin+ENS-f)/24));$('plan').style.opacity=Math.min(l((f-D[0]-10)/16),l((fin+10-f)/14));
+ E.forEach((e,i)=>{const a=D[i]+22,b=D[i+1]+6,on=f>=a&&f<b;e.d.style.display=on?'block':'none';if(!on)return;const o=l((b-f)/9),k=s((f-a)/12);e.d.children[0].firstChild.style.transform=`translateY(${(1-k)*112}%)`;e.d.style.opacity=o;[1,2].forEach(j=>{const q=s((f-a-5-j*5)/14);e.d.children[j].style.opacity=q;e.d.children[j].style.transform=`translateY(${(1-q)*16}px)`});const h=e.d.offsetHeight;e.d.style.top=(470-h/2)+'px'});
+ const i=E.findIndex((e,i)=>f>=D[i]+14&&f<D[i+1]+14);if(i>=0){const k=s((f-D[i]-14)/12);$('pts').innerHTML=i==19?[[276,250,4],[455,500,2.6]].map(([x,y,w])=>{const a=px(x,-y),b=px(x,y);return`<path d="M${a}L${b}" stroke="#ff8a52" stroke-width="${w}" opacity="${k}"/>`}).join(''):E[i][4].map(p=>{const q=px(...p);return`<circle cx="${q[0]}" cy="${q[1]}" r="${5+5*(1-k)}" fill="#ff8a52" opacity="${k}"/>`}).join('')}
+ $('titre').style.opacity=Math.min(l((f-16)/16),l((150-f)/16));
+ let h='';C.forEach((c,j)=>{const a=fin+44+j*36,k=s((f-a)/14)*l((fin+ENS-6-f)/14);$('chaine').children[j].style.opacity=k;$('chaine').children[j].style.transform=`translateY(${(1-s((f-a)/14))*18}px)`;const P=POINTS[f];if(!P||k<=0)return;for(const n of c[3]){const p=P[n];h+=`<circle cx="${p[0]*1920}" cy="${(1-p[1])*1080}" r="${24+30*(1-s((f-a)/16))}" fill="${c[2]}30" stroke="${c[2]}" stroke-width="5" opacity="${k}"/>`}});$('traits').innerHTML=h;
+ $('marque').style.opacity=l((f-fin-ENS-62)/18);
+}
+window.pret=document.fonts.load('700 80px Archivo').then(()=>document.fonts.ready).then(()=>1);
+</script></body></html>

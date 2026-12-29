@@ -1,0 +1,54 @@
+{
+  "Chaleur et soleil": {
+    "Dilatation au soleil": "0,253 mm sur la plus grande longueur",
+    "Plein soleil d'été, pièce claire": "43 °C : garde 84 % de sa résistance, casse vers 0,85 N·m",
+    "Ramollit vers": "88 °C",
+    "Si elle est bloquée entre deux appuis": "contrainte de 3,81 MPa",
+    "Voiture fermée au soleil, pièce claire": "66 °C : garde 67 % de sa résistance, casse vers 0,67 N·m",
+    "À l'ombre, 25 °C": "25 °C : garde 98 % de sa résistance, casse vers 0,99 N·m"
+  },
+  "Impression 3D": {
+    "Contact avec le plateau": "21,2 cm²",
+    "Durée estimée": "0,4 h (débit moyen de 10 mm³/s)",
+    "Matière": "14,8 g, soit environ 0,30 € à 20 €/kg",
+    "Paroi la plus fine": "0,787 mm",
+    "Surplombs de plus de 45°": "4 % de la surface",
+    "Taille": "tient sur un plateau de 256 mm"
+  },
+  "constats": [
+    {
+      "amelioration": "Épaissis cet endroit, ajoute un congé d'au moins 1,08 mm dans l'angle ou une nervure.",
+      "constat": "Elle casse avant 1,2 N·m en « torsion », à 21,3 mm de hauteur, au milieu en X, côté haut en Y (x 76,4 mm, y 139 mm).",
+      "niveau": "Défaut"
+    },
+    {
+      "amelioration": "Porte les parois à 1,2 mm au moins.",
+      "constat": "Paroi très fine : 0,787 mm. Une buse de 0,4 mm a besoin de 0,8 mm.",
+      "niveau": "À surveiller"
+    },
+    {
+      "amelioration": null,
+      "constat": "Stable posée : il faut la pencher de 84 ° pour qu'elle tombe.",
+      "niveau": "Point fort"
+    },
+    {
+      "amelioration": null,
+      "constat": "Elle supporte le soleil et une voiture fermée en été.",
+      "niveau": "Point fort"
+    }
+  ],
+  "efforts_maximaux": {
+    "Appui sur le dessus": "casse vers 284 N, à 18 mm de hauteur, au milieu en X, côté haut en Y (x 62,5 mm, y 135 mm) : les couches se décollent ; bouge de 84,1 µm sous 35 N",
+    "Arrachement vers le haut": "casse vers 180 N, à 17,7 mm de hauteur, au milieu en X, côté haut en Y (x 49,4 mm, y 134 mm) : les couches se décollent ; bouge de 84,1 µm sous 35 N",
+    "Chute sur le dessus": "casse au-delà de 666 mm environ (choc à plat ; sur un coin, compte trois fois moins)",
+    "Poussée en haut, dans la largeur": "casse vers 82 N, à 8,28 mm de hauteur, au milieu en X, côté haut en Y (x 86,7 mm, y 133 mm) : les couches se décollent ; bouge de 0,475 mm sous 35 N",
+    "Poussée en haut, dans la longueur": "casse vers 297 N, à 8,28 mm de hauteur, au milieu en X, côté haut en Y (x 86,7 mm, y 133 mm) : les couches se décollent ; bouge de 0,121 mm sous 35 N",
+    "Torsion": "casse vers 1,0 N·m, à 21,3 mm de hauteur, au milieu en X, côté haut en Y (x 76,4 mm, y 139 mm) : la matière cède ; bouge de 1,04 mm sous 1,2 N·m"
+  },
+  "origine_trainee": {},
+  "Équilibre et bascule": {
+    "Centre de gravité": "x 69,7 mm, y 75,9 mm, à 6,81 mm de hauteur",
+    "Point de bascule": "penche de 83,6 ° vers +Y et elle tombe",
+    "Poussée qui la renverse, en haut": "0,41 N"
+  }
+}

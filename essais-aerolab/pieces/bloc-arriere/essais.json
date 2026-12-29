@@ -1,0 +1,49 @@
+{
+  "Chaleur et soleil": {
+    "Dilatation au soleil": "0,294 mm sur la plus grande longueur",
+    "Plein soleil d'été, pièce claire": "43 °C : garde 84 % de sa résistance, casse vers 183 N",
+    "Ramollit vers": "88 °C",
+    "Si elle est bloquée entre deux appuis": "contrainte de 3,81 MPa",
+    "Voiture fermée au soleil, pièce claire": "66 °C : garde 67 % de sa résistance, casse vers 144 N",
+    "À l'ombre, 25 °C": "25 °C : garde 98 % de sa résistance, casse vers 213 N"
+  },
+  "Impression 3D": {
+    "Contact avec le plateau": "31,2 cm²",
+    "Durée estimée": "2,2 h (débit moyen de 10 mm³/s)",
+    "Matière": "81,6 g, soit environ 1,63 € à 20 €/kg",
+    "Paroi la plus fine": "1,78 mm",
+    "Surplombs de plus de 45°": "2 % de la surface",
+    "Taille": "tient sur un plateau de 256 mm"
+  },
+  "constats": [
+    {
+      "amelioration": null,
+      "constat": "Stable posée : il faut la pencher de 22 ° pour qu'elle tombe.",
+      "niveau": "Point fort"
+    },
+    {
+      "amelioration": null,
+      "constat": "Elle tient 50 N dans tous les sens, avec une marge de 4,3 au moins (point faible : poussée en haut, dans la longueur, à 142 mm de hauteur, au milieu en X, côté haut en Y (x 29,6 mm, y 59,6 mm)).",
+      "niveau": "Point fort"
+    },
+    {
+      "amelioration": null,
+      "constat": "Elle supporte le soleil et une voiture fermée en été.",
+      "niveau": "Point fort"
+    }
+  ],
+  "efforts_maximaux": {
+    "Appui sur le dessus": "casse vers 1124 N, à 151 mm de hauteur, au milieu en X, côté haut en Y (x 29,5 mm, y 59,7 mm) : la matière cède ; bouge de 53,9 µm sous 50 N",
+    "Arrachement vers le haut": "casse vers 484 N, à 151 mm de hauteur, au milieu en X, côté haut en Y (x 29,5 mm, y 59,7 mm) : les couches se décollent ; bouge de 53,9 µm sous 50 N",
+    "Chute sur le dessus": "casse au-delà de 852 mm environ (choc à plat ; sur un coin, compte trois fois moins)",
+    "Poussée en haut, dans la largeur": "casse vers 332 N, à 138 mm de hauteur, au milieu en X, au milieu en Y (x 33,3 mm, y 27,3 mm) : les couches se décollent ; bouge de 0,395 mm sous 50 N",
+    "Poussée en haut, dans la longueur": "casse vers 216 N, à 142 mm de hauteur, au milieu en X, côté haut en Y (x 29,6 mm, y 59,6 mm) : les couches se décollent ; bouge de 0,311 mm sous 50 N",
+    "Torsion": "casse vers 6,0 N·m, à 142 mm de hauteur, au milieu en X, côté haut en Y (x 29,6 mm, y 59,6 mm) : les couches se décollent ; bouge de 99,2 µm sous 1,0 N·m"
+  },
+  "origine_trainee": {},
+  "Équilibre et bascule": {
+    "Centre de gravité": "x 40 mm, y 29,9 mm, à 72,2 mm de hauteur",
+    "Point de bascule": "penche de 22,5 ° vers -Y et elle tombe",
+    "Poussée qui la renverse, en haut": "0,15 N"
+  }
+}
